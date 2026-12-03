@@ -1,0 +1,27 @@
+# Python / environment
+venv
+.venv
+__pycache__
+*.pyc
+*.pyo
+
+# Secrets and git
+.env
+.git
+.gitignore
+
+# Tests
+tests
+**/tests
+conftest.py
+test.py
+
+# Vector DB (mounted as a volume, not inside the image)
+**/chromadb
+**/chroma_db
+
+# Other heavy or useless files
+*.log
+*.pdf
+.vscode
+.idea
